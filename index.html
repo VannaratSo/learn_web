@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>W3Schools</title>
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
     <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+    <link rel="stysheet" type="text/css" href="css/bootstrap.min.css"/>
     <link rel="stylesheet" type="text/css" href="css/custom.css" />
   </head>
   <body class="bg-light text-dark">
@@ -68,18 +70,16 @@
             </li>
           </ul>
           <form class="d-flex">
-            <input
-              type="text"
-              class="form-control w-100 rounded-pill"
-              placeholder="Search"
-            />
-            <button class="btn btn-success rounded-pill ms-2">Search</button>
-          </form>
+        <input class="form-control rounded-pill me-2" type="search" placeholder="Search..." aria-label="Search">
+        <button class="btn btn-outline-success rounded-pill" type="submit">Search</button>
+      </form>
           <button id="themeToggle" class="btn btn-outline rounded-pill ms-2">
             🌙
           </button>
-          <!-- Right Menu -->
           <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="#"></a>
+            </li>
             <li class="nav-item">
               <a class="nav-link" href="#">For Teachers</a>
             </li>
@@ -131,9 +131,7 @@
           <a href="#" class="text-white mx-2 text-decoration-none">Sass</a>
           <a href="#" class="text-white mx-2 text-decoration-none">Git</a>
           <a href="#" class="text-white mx-2 text-decoration-none">AI</a>
-          <a href="#" class="text-white mx-2 text-decoration-none"
-            >Cybersecurity</a
-          >
+          <a href="#" class="text-white mx-2 text-decoration-none">Cybersecurity</a>
           <a href="#" class="text-white mx-2 text-decoration-none">Excel</a>
           <a href="#" class="text-white mx-2 text-decoration-none">DSA</a>
         </div>
@@ -147,19 +145,15 @@
         <p class="text-warning fs-5">
           With the world's largest web developer site.
         </p>
-        <div class="d-flex justify-content-center mt-3">
-          <input
-            type="text"
-            class="form-control w-50 rounded-pill ms-2"
-            placeholder="Search our tutorials, e.g. HTML"
-          />
-          <button class="btn btn-success rounded-pill ms-2">Search</button>
-          <a class="search-icon" href="#"><i class="fa fa-search"></i></a>
-        </div>
-        <p class="mt-3">
-          <a href="#" class="fw-bold text-white">Not Sure Where To Begin?</a>
-        </p>
-      </div>
+        <form class="d-flex justify-content-center mt-4 search-bar">
+      <input type="text" class="form-control search-input" placeholder="Search our tutorials, e.g. HTML">
+      <button class="btn btn-success search-btn" type="submit">
+        <i class="bi bi-search"></i>
+      </button>
+    </form>
+
+    <p class="mt-4"><a href="#" class="fw-bold text-decoration-underline text-white">Not Sure Where To Begin?</a></p>
+  </div>
     </section>
         <svg style="background-color:#D9EEE1;" width="100%" height="70" viewBox="0 0 100 100" preserveAspectRatio="none">
   <path id="wavepath" d="M0,0  L110,0C35,150 35,0 0,100z" fill="#282A35"></path>
@@ -173,7 +167,7 @@
         <div class="col-md-6 mb-4">
           <h1 class="fw-bold">HTML</h1>
           <p class="fs-5">The language for building web pages</p>
-          <div class="d-flex flex-column gap-3 w-50 mt-3">
+          <div class="d-flex flex-column gap-3 w-100 mt-3">
             <a href="#" class="btn btn-learn rounded-pill ms-2">Learn HTML</a>
             <a href="#" class="btn btn-ref rounded-pill ms-2">HTML Reference</a>
             <a href="#" class="btn btn-cert rounded-pill ms-2">Get Certified</a>
@@ -208,7 +202,7 @@
         <div class="col-md-6 mb-4">
           <h1 class="fw-bold">CSS</h1>
           <p class="fs-5">The language for styling web pages</p>
-          <div class="d-flex flex-column gap-3 w-50 mt-3">
+          <div class="d-flex flex-column gap-3 w-100 mt-3">
             <a href="#" class="btn btn-learn rounded-pill ms-2">Learn CSS</a>
             <a href="#" class="btn btn-ref rounded-pill ms-2">CSS Reference</a>
             <a href="#" class="btn btn-cert rounded-pill ms-2">Get Certified</a>
@@ -241,7 +235,7 @@ p {
         <div class="col-md-6 mb-4">
           <h1 class="fw-bold ">JavaScript</h1>
           <p class="fs-5">The language for programming web pages</p>
-          <div class="d-flex flex-column gap-3 w-50 mt-3">
+          <div class="d-flex flex-column gap-3 w-100 mt-3">
             <a href="#" class="btn btn-learn rounded-pill ms-2">Learn JavaScript</a>
             <a href="#" class="btn btn-ref rounded-pill ms-2">JavaScript Reference</a>
             <a href="#" class="btn btn-cert rounded-pill ms-2">Get Certified</a>
@@ -257,7 +251,7 @@ document.getElementById("demo")
             <a href="#" class="btn btn-success mt-3 rounded-pill ms-2">Try it Yourself</a>
           </div>
         </div>
-      </div>
+      </div>   
     </div>
   </section>
   <section class="section-python">
@@ -266,7 +260,7 @@ document.getElementById("demo")
         <div class="col-md-6 mb-4">
           <h1 class="fw-bold">Python</h1>
           <p class="fs-5">A popular language for web and software development</p>
-          <div class="d-flex flex-column gap-3 w-50 mt-3">
+          <div class="d-flex flex-column gap-3 w-100 mt-3">
             <a href="#" class="btn btn-learn rounded-pill ms-2">Learn Python</a>
             <a href="#" class="btn btn-ref rounded-pill ms-2">Python Reference</a>
             <a href="#" class="btn btn-cert rounded-pill ms-2">Get Certified</a>
@@ -287,6 +281,128 @@ print(x + y)
       </div>
     </div>
    </section>
+   <section class="bg-dark">
+    <div class="container py-5">
+  <div class="row g-4">
+    <!-- W3.php -->
+    <div class="col-md-6">
+      <div class="card" style="background-color: #91a4d8;">
+        <h3 class="fw-bold">W3.PHP</h3>
+        <p>A CSS framework for faster and better responsive web pages</p>
+        <a href ="#"class="btn btn-custom">Learn W3.CSS</a>
+      </div>
+    </div>
+    <!-- jQuery -->
+    <div class="col-md-6">
+      <div class="card" style="background-color: #f2f3f5;">
+        <h3 class="fw-bold">jQuery</h3>
+        <p>A CSS framework for designing better web pages</p>
+        <a href="#" class="btn btn-custom">Learn Bootstrap</a>
+      </div>
+    </div>
+    <!-- W3.Java -->
+    <div class="col-md-6">
+      <div class="card" style="background-color: #91d8af;">
+        <h3 class="fw-bold">W3.Java</h3>
+        <p>A CSS framework for faster and better responsive web pages</p>
+        <a href="#" class="btn btn-custom">Learn W3.CSS</a>
+      </div>
+    </div>
+    <!-- C++ -->
+    <div class="col-md-6">
+      <div class="card" style="background-color: #ddc698;">
+        <h3 class="fw-bold">C++</h3>
+        <p>A CSS framework for designing better web pages</p>
+        <a href="#" class="btn btn-custom">Learn Bootstrap</a>
+      </div>
+    </div>
+    <!-- W3.CSS -->
+    <div class="col-md-6">
+      <div class="card" style="background-color: #91d8d5;">
+        <h3 class="fw-bold">W3.CSS</h3>
+        <p>A CSS framework for faster and better responsive web pages</p>
+        <a href="#" class="btn btn-custom">Learn W3.CSS</a>
+      </div>
+    </div>
+    <!-- Bootstrap -->
+    <div class="col-md-6">
+      <div class="card" style="background-color: #c582d3;">
+        <h3 class="fw-bold">Bootstrap</h3>
+        <p>A CSS framework for designing better web pages</p>
+        <a href="#" class="btn btn-custom">Learn Bootstrap</a>
+      </div>
+    </div>
+    <!-- C -->
+    <div class="col-md-6">
+      <div class="card" style="background-color: #f7b6bb; height: 120px;">
+        <h4 class="fw-bold">C</h4>
+      </div>
+    </div>
+    <!-- C# -->
+    <div class="col-md-6">
+      <div class="card" style="background-color: #f8ef9d; height: 120px;">
+        <h4 class="fw-bold">C#</h4>
+      </div>
+    </div>
+    <!-- R -->
+    <div class="col-md-3">
+      <div class="card" style="background-color: #ece7e9; height: 100px;">
+        <h5 class="fw-bold">R</h5>
+      </div>
+    </div>
+    <!-- Kotlin -->
+    <div class="col-md-3">
+      <div class="card" style="background-color: #cfe9e0; height: 100px;">
+        <h5 class="fw-bold">Kotlin</h5>
+      </div>
+    </div>
+    <!-- Node.js -->
+    <div class="col-md-3">
+      <div class="card" style="background-color: #91d8d5; height: 100px;">
+        <h5 class="fw-bold">Node.js</h5>
+      </div>
+    </div>
+    <!-- React -->
+    <div class="col-md-3">
+      <div class="card" style="background-color: #e2a7ac; height: 100px;">
+        <h5 class="fw-bold">React</h5>
+      </div>
+    </div> 
+  </div>
+</div>
+   </section>
+   <section class="section-login">
+   <div class="container py-5">
+   <div>
+     <h1 class="fw-bold"> Sign up / log in </h1>
+     <p class="mb-0">Create a free account to track your progress, and get access to more features and learning materials.</p>
+     <img src="https://www.w3schools.com/dashboard1.webp" alt="Dynamic Spaces" style="max-width:100%;" loading="lazy">
+    </div>
+    <button class="btn btn-success rounded-pill ms-2">sign up for free</button>
+   </section>
+   <section class="bg-dark text-white text-center py-4">
+    <div class="container py-5">
+      <h1 class="fw-bold">Code Editor</h1>
+      <p class="mb-0">With our online code editor, you can edit code and view the result in your browser</p>
+    </div>
+    <picture class="ms-2 ">
+      <source srcset="https://www.w3schools.com/codeeditor.webp" type="image/webp" style="width:100%;height:auto;display:block;border-bottom-left-radius:4px;border-bottom-right-radius:4px;">
+      <img src="codeeditor.gif" loading="lazy" alt="Frontend Code Editor" style="margin-left:150px;width:80%;height:auto;display:block;border-bottom-left-radius:4px;border-bottom-right-radius:4px;">
+    </picture class>
+     <div class="mt-3 ms-2">
+            <a href="#" class="btn rounded-pill ms-2" style="background-color: #0aa36f;color:#ece7e9">try Frontend editor(HTML,CSS,JS)</a>
+            <a href="#" class="btn rounded-pill ms-2" style="background-color: #e6e48b;color:#083000">try backend editor(python,PHP,java,c)</a>
+     </div>
+    </section>
+    <section class="bg-light text-dark text-center py-4">
+      <div class="container py-5">
+      <h1 class="fw-bold">W3Schools Spaces</h1>
+      <p class="mb-0">If you want to create your own website, check out<a href="#" class="fw-bold"style="color: #083000">W3<span style="color: #0aa36f;">Schools</span></a></p>
+      <source srcset="https://www.w3schools.com/spaces/dynamicspaces.webp" type="image/webp" style="border:2px solid #f1f1f1;border-radius:5px;max-width:100%;width:850px;margin-bottom: 55px; margin-top: 20px;">
+      <img src="https://www.w3schools.com/spaces/dynamicspaces.webp" alt="Dynamic Spaces" style="border:5px solid #f1f1f1;border-radius:5px;max-width:100%;width:850px;margin-bottom: 55px; margin-top: 20px;" loading="lazy">
+    </div>
+    <button class="btn btn-success rounded-pill ms-2">learn more</button>
+    </section>
     <footer class="bg-dark text-white text-center py-4">
       <p class="mb-0">© 2025 W3Schools. All rights reserved.</p>
     <script>
@@ -310,7 +426,7 @@ print(x + y)
           : "🌙";
       });
     </script>
-    <script src="js/bootstrap.bundle.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/custom.js"></script>
   </body>
 </html>
